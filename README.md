@@ -1,5 +1,7 @@
 # 声屿 Soundisle
 
+![声屿听景首页：秋江红枫与山水倒影中展示许嵩《有何不可》，底部为音乐播放器。](docs/images/listening-room.jpg)
+
 一个单用户的音乐网站。界面使用 Next.js App Router、TypeScript 和 Tailwind CSS，听景页以全屏秋江山水为背景，原生 CSS 驱动水面倒影循环，流水可单独暂停。曲库以叠在画上的面板打开。界面使用宋体标题，并适配系统的减少动态效果设置。
 
 ## 本地运行
